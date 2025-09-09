@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+  background: #F2EAE2;
+}
+.container{
+    margin: auto;
+    border-radius: 10px;
+}
+.perfume-span{
+    color:  #6C7289;
+font-family: Montserrat;
+font-size: 12px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+letter-spacing: 5px;
+}
+.perfume-title{
+    color: #1C232B;
+font-family: Fraunces;
+font-size: 32px;
+font-style: normal;
+font-weight: 700;
+line-height: 32px; /* 100% */
+}
+.perfume-text{
+    color:#6C7289;
+font-family: Montserrat;
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: 23px; /* 164.286% */
+}
+.number-span{
+    color: #3D8168;
+font-family: Fraunces;
+font-size: 32px;
+font-style: normal;
+font-weight: 700;
+line-height: 32px; /* 100% */
+}
+.perfume-btn{
+    border-radius: 8px;
+background:#3D8168;
+color: #FFF;
+font-family: Montserrat;
+font-size: 14px;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
